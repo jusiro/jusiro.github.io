@@ -6,6 +6,7 @@ main:
     conference: <strong>NeurIPS</strong>, 2026.
     image: ./assets/img/publications/26_neurips_teaser.png
     pdf: https://arxiv.org/abs/2609.37298
+    poster: ./assets/files/posters/26_neurips_poster.pdf
     code: https://github.com/jusiro/T-FCP
 
   - title: "A Foundation Language-Image Model of the Retina (FLAIR): Encoding Expert Knowledge in Text Supervision"
