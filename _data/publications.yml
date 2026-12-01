@@ -8,6 +8,7 @@ main:
     pdf: https://arxiv.org/abs/2609.37298
     poster: ./assets/files/posters/26_neurips_poster.pdf
     code: https://github.com/jusiro/T-FCP
+    openreview: https://openreview.net/forum?id=pwt7abXpU8
 
   - title: "A Foundation Language-Image Model of the Retina (FLAIR): Encoding Expert Knowledge in Text Supervision"
     authors: <strong>Julio Silva-Rodríguez et al.</strong>
