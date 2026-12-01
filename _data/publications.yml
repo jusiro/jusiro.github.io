@@ -18,7 +18,6 @@ main:
     stars: https://img.shields.io/github/stars/jusiro/FLAIR?style=social&label=Stars
     page: https://jusiro.github.io/projects/flair
     image: ./assets/img/publications/25_flair_teaser.png
-    bibtex: ./assets/bibtexts/25_flair.bib
     slides: ./assets/files/slides/25_media_flair_slides.pdf
     poster: ./assets/files/posters/25_media_flair_poster.pdf
     notes: -Open weights (>500 downloads/month)
@@ -32,7 +31,6 @@ main:
     stars: https://img.shields.io/github/stars/jusiro/CLIP-Conformal?style=social&label=Stars
     page: https://jusiro.github.io/projects/confot
     image: ./assets/img/publications/25_cvpr_teaser.png
-    bibtex: ./assets/bibtexts/25_cvpr.bib
     poster: ./assets/files/posters/25_cvpr_poster.pdf
 
   - title: "A Closer Look at the Few-Shot Adaptation of Large Vision-Language Models"
@@ -44,7 +42,6 @@ main:
     stars: https://img.shields.io/github/stars/jusiro/CLAP?style=social&label=Stars
     page: https://jusiro.github.io/projects/clap
     image: ./assets/img/publications/24_cvpr_teaser.png
-    bibtex: ./assets/bibtexts/24_cvpr.bib
     slides: ./assets/files/slides/24_cvpr_slides.pdf
     poster: ./assets/files/posters/24_cvpr_poster.pdf
 
@@ -67,7 +64,6 @@ main:
     stars: https://img.shields.io/github/stars/jusiro/FCA?style=social&label=Stars
     notes: -Oral
     image: ./assets/img/publications/25_ipmi_fca_teaser.png
-    bibtex: ./assets/bibtexts/25_ipmi_fca.bib
     slides: ./assets/files/slides/25_ipmi_dlilp_slides.pdf
 
   - title: "Trustworthy Few-Shot Transfer of Medical VLMs through Split Conformal Prediction"
@@ -88,7 +84,6 @@ main:
     stars: https://img.shields.io/github/stars/jusiro/DLILP?style=social&label=Stars
     page: https://jusiro.github.io/projects/dlilp.html
     image: ./assets/img/publications/25_ipmi_dlilp_teaser.png
-    bibtex: ./assets/bibtexts/25_ipmi_dlilp.bib
     slides: ./assets/files/slides/25_ipmi_dlilp_slides.pdf
     poster: ./assets/files/posters/25_ipmi_dlilp_poster.pdf
 
@@ -110,7 +105,6 @@ main:
     stars: https://img.shields.io/github/stars/jusiro/fewshot-finetuning?style=social&label=Stars
     page: https://jusiro.github.io/projects/fseft.html
     image: ./assets/img/publications/23_fseft_teaser.png
-    bibtex: ./assets/bibtexts/25_fseft.bib
     slides: ./assets/files/slides/23_miccaiw_slides.pdf
     poster: ./assets/files/posters/23_miccaiw_poster.pdf
 
@@ -122,5 +116,4 @@ main:
     code: https://github.com/cvblab/gleason_grading_cmpb
     dataset: https://data.mendeley.com/datasets/9xxm58dvs3/2
     image: ./assets/img/publications/20_cmpb_teaser.png
-    bibtex: ./assets/bibtexts/20_cmpb.bib
     notes: -SICAPv2 (+6.2K downloads)
